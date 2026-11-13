@@ -1,0 +1,21 @@
+# Changes in pyvscpclasses
+
+Every change that goes into a release is listed here, newest release first.
+Add each change under **Unreleased** when it is made. When a release is
+tagged, rename **Unreleased** to the version and date, and start a new
+**Unreleased** section above it.
+
+## Unreleased
+
+- Fixed VSCP2_TYPE_PROTOCOL_WRITE_REGISTER_DIRECT (5ff2d91)
+- Update classes (e46d23d)
+- Updated to new naming convention (4490d47)
+- Updated classes to latest definition (7fadbb6)
+- Updated classes/types to latest (0cb210e)
+- Added class2.security (0c1952c)
+- Class/type data update (d795a45)
+- Bumped version (e79a64a)
+
+## v0.0.12 - 2022-05-23
+
+- Class defintions updated (c50cb92)
