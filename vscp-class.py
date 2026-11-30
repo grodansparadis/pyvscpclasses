@@ -19,7 +19,7 @@
 #            !!!!!!!!!!!!!!!!!!!!  W A R N I N G  !!!!!!!!!!!!!!!!!!!!
 #                           This file is auto-generated
 #                see https://github.com/grodansparadis/vscp-classes
-#                        Generated: 2024-11-05 21:03:53.049764
+#                        Generated: 2026-11-30 11:19:06.761989
 #
  
 VSCP_CLASS1_PROTOCOL                     = 0      # VSCP Protocol Functionality
@@ -123,6 +123,7 @@ VSCP_CLASS2_DISPLAY                      = 1030   # Level II Display
 VSCP_CLASS2_SECURITY                     = 1034   # Level II Security
 VSCP_CLASS2_MEASUREMENT_STR              = 1040   # Level II Measurement string
 VSCP_CLASS2_MEASUREMENT_FLOAT            = 1060   # Level II Measurement float
+VSCP_CLASS2_TIMED_WEATHER_FORECAST       = 1080   # Timed weather forecast
 VSCP_CLASS2_VSCPD                        = 65535  # Level II VSCP Daemon internal events
  
  
