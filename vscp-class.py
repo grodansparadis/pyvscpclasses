@@ -19,7 +19,7 @@
 #            !!!!!!!!!!!!!!!!!!!!  W A R N I N G  !!!!!!!!!!!!!!!!!!!!
 #                           This file is auto-generated
 #                see https://github.com/grodansparadis/vscp-classes
-#                        Generated: 2026-12-16 14:24:57.567174
+#                        Generated: 2026-12-18 16:59:09.723137
 #
  
 VSCP_CLASS1_PROTOCOL                     = 0      # VSCP Protocol Functionality
@@ -59,6 +59,7 @@ VSCP_CLASS1_WEATHER                      = 90     # Weather
 VSCP_CLASS1_WEATHER_FORECAST             = 95     # Weather forecast
 VSCP_CLASS1_PHONE                        = 100    # Phone
 VSCP_CLASS1_DISPLAY                      = 102    # Display
+VSCP_CLASS1_ENERGY_STATUS                = 108    # Energy status
 VSCP_CLASS1_IR                           = 110    # IR Remote I/f
 VSCP_CLASS1_CONFIGURATION                = 120    # Configuration
 VSCP_CLASS1_GNSS                         = 206    # Position (GNSS)
@@ -105,6 +106,7 @@ VSCP_CLASS2_LEVEL1_WEATHER               = 602    # Class2 Level I Weather
 VSCP_CLASS2_LEVEL1_WEATHERFORECAST       = 607    # Class2 Level I Weather Forecast
 VSCP_CLASS2_LEVEL1_PHONE                 = 612    # Class2 Level I Phone
 VSCP_CLASS2_LEVEL1_DISPLAY               = 614    # Class2 Level I Display
+VSCP_CLASS2_LEVEL1_ENERGY_STATUS         = 620    # Class2 Level I Energy status
 VSCP_CLASS2_LEVEL1_IR                    = 622    # Class2 Level I IR
 VSCP_CLASS2_LEVEL1_GNSS                  = 718    # Class2 Level I GNSS
 VSCP_CLASS2_LEVEL1_WIRELESS              = 724    # Class2 Level I Wireless
