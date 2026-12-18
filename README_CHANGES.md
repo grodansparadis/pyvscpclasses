@@ -7,6 +7,10 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- No changes since the last release.
+
+## v0.0.13 - 2026-12-18
+
 - Class definitions: CLASS1.ENERGY_STATUS (108: Type=1 Energy price, Type=2 Energy prices published) and CLASS2.LEVEL1.ENERGY_STATUS (620), from vscp-classes
 - Fixed VSCP2_TYPE_PROTOCOL_WRITE_REGISTER_DIRECT (5ff2d91)
 - Update classes (e46d23d)
